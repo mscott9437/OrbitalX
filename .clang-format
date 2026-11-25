@@ -1,0 +1,35 @@
+BasedOnStyle: LLVM
+
+Language: Cpp
+
+IndentWidth: 3
+TabWidth: 3
+UseTab: Never
+
+ContinuationIndentWidth: 3
+AlignAfterOpenBracket: DontAlign
+AlignOperands: DontAlign
+
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterClass: true
+  AfterStruct: true
+  AfterEnum: true
+  AfterFunction: true
+  AfterNamespace: false
+  AfterControlStatement: Always
+  BeforeElse: true
+
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+PointerAlignment: Right
+ReferenceAlignment: Right
+
+ColumnLimit: 100
+
+NamespaceIndentation: All
+AccessModifierOffset: -4
+
+SortIncludes: false
