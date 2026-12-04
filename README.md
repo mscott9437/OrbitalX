@@ -1,6 +1,6 @@
-# OrbitalOps
+# OrbitalX
 
-**OrbitalOps** is a visualization engine for digital twin infrastructure which provides a foundation for rendering, exploring, and interacting with virtual representations of real-world systems.
+**OrbitalX** is a visualization engine for digital twin infrastructure which provides a foundation for rendering, exploring, and interacting with virtual representations of real-world systems.
 
 Built with **C++** and **Vulkan**, it presents a modular rendering architecture with GPU resource management to support the development and real-time monitoring of industrial infrastructure.
 
@@ -36,9 +36,5 @@ cmake --build build
 ## Run
 
 ```bash
-./build/OrbitalOps
+./build/OrbitalX
 ```
-
-## License
-
-MIT
